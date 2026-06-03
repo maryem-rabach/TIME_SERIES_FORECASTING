@@ -1,4 +1,4 @@
-# Prévision de séries temporelles — LSTM, RNN & modèles classiques
+# Prévision de séries temporelles — ANN,LSTM, RNN & modèles classiques
 
 Comparaison de différentes approches de prévision sur une série temporelle
 (`serie154R.csv`) : réseaux de neurones récurrents (LSTM, SimpleRNN) en Python,
