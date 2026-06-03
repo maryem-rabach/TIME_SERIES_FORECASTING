@@ -1,0 +1,22 @@
+# ─── Environnements ───────────────────────────────
+venv/
+env/
+.conda/
+__pycache__/
+*.pyc
+
+# ─── Modèles entraînés ────────
+*.keras
+*.h5
+
+# ─── Notebooks ─────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── R ─────────────────────────────────────────────
+.Rhistory
+.RData
+.Rproj.user/
+
+# ─── Système / éditeur ─────────────────────────────
+.DS_Store
+.vscode/
