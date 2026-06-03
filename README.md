@@ -7,15 +7,15 @@ et modèles statistiques classiques (ETS, Prophet, NNETAR) en R.
 ## Contenu du projet
 
 ### Modèles Python (réseaux de neurones)
-- `lstm_multistep.py` / `rnn_multistep.py` — prédiction itérative (multistep)
-- `lstm_multioutput.py` / `rnn_multioutput.py` — prédiction multi-output (5 pas d'un coup)
-- `ann_multioutput.py` — réseau dense multi-output
--- `ann_multistep.py` — réseau dense multi-step
+- `LSTM_MULTISTEP.py` / `RNN_MULTISTEP.py` — prédiction itérative (multistep)
+- `LSTM_MULTIOUTPUT.py` / `RNN_MULTIOUTPUT.py` — prédiction multi-output (5 pas d'un coup)
+- `ANN_MULTIOUTPUT.py` — réseau dense multi-output
+-- `ANN_MULTISTEP.py` — réseau dense multi-step
 ### Modèles R (méthodes classiques)
-- `ets.R` — lissage exponentiel
-- `prophet.R` — modèle Prophet
-- `nnetar.R` — réseau de neurones autorégressif
-- `optimisation_croisee.R` — validation croisée
+- `Ets.R` — lissage exponentiel
+- `Prophet.R` — modèle Prophet
+- `Nnetar.R` — réseau de neurones autorégressif
+- `Optimisation_croisee.R` — validation croisée
 
 ## Méthodologie
 - Normalisation Min-Max calculée sur le train uniquement
